@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: Apache-2.0
+
+// API 28 assumes the downstream schedtune controller. This kernel uses uclamp.
+prebuilt_etc {
+    name: "exynos9820_cgroups_28.json",
+    src: "cgroups_28.json",
+    // Keep a distinct install path: the excluded module still has a build rule.
+    filename: "exynos9820_cgroups_28.json",
+    sub_dir: "task_profiles",
+    overrides: ["cgroups_28.json"],
+}
