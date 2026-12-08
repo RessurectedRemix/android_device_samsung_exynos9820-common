@@ -303,11 +303,10 @@ PRODUCT_PACKAGES += \
 endif
 
 # Task profiles
-# Replace the API-28 schedtune compatibility config for this uclamp kernel.
-PRODUCT_PACKAGES += exynos9820_cgroups_28.json
+# Override legacy API-level schedtune descriptors and profiles on vendor.
 
 PRODUCT_COPY_FILES += \
-    system/core/libprocessgroup/profiles/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json \
+    $(COMMON_PATH)/configs/power/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json \
     $(COMMON_PATH)/configs/power/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json \
 
 # Thermal
