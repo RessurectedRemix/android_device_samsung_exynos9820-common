@@ -7,12 +7,6 @@
 // 32-bit only, and newer Samsung builds speak a newer trusted app protocol.
 //
 
-soong_namespace {
-    imports: [
-        "hardware/samsung",
-        "vendor/samsung/exynos9820-common",
-    ],
-
 cc_library_shared {
     name: "liboemcrypto",
     vendor: true,
