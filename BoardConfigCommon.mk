@@ -113,7 +113,10 @@ KSU_NEXT ?= n
 ifeq ($(KSU_NEXT),y)
 TARGET_KERNEL_CONFIG_EXT += $(TARGET_KERNEL_SOURCE)/arch/arm64/configs/exynos9820-ksu-next.config
 else ifeq ($(KSU_NEXT),n)
-TARGET_KERNEL_CONFIG_EXT += $(TARGET_KERNEL_SOURCE)/arch/arm64/configs/exynos9820-kazesu.config
+# The 7.4 kernel branch ships FinaSU, the 7.3 branch still ships KazeSU.
+TARGET_KERNEL_CONFIG_EXT += $(firstword \
+    $(wildcard $(TARGET_KERNEL_SOURCE)/arch/arm64/configs/exynos9820-finasu.config) \
+    $(TARGET_KERNEL_SOURCE)/arch/arm64/configs/exynos9820-kazesu.config)
 else
 $(error KSU_NEXT must be y or n)
 endif
