@@ -1,0 +1,2 @@
+## Media profiles: vendor/etc/media_profiles_linaro.xml
+ro.media.xml_variant.profiles=_linaro

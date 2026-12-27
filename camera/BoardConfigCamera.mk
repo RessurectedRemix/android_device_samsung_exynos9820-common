@@ -85,6 +85,13 @@ endif
 # Makes hw_get_module() choose camera.linaro over a Samsung camera.exynos98x5.
 TARGET_VENDOR_PROP += $(COMMON_PATH)/camera/linaro-camera.prop
 
+# Recording profiles: the F62 has other cameras behind the same IDs
+ifeq ($(TARGET_DEVICE),f62)
+TARGET_VENDOR_PROP += $(COMMON_PATH)/camera/media-profiles-f62.prop
+else
+TARGET_VENDOR_PROP += $(COMMON_PATH)/camera/media-profiles.prop
+endif
+
 else
 
 # Samsung's closed HAL
