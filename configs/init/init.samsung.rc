@@ -942,7 +942,6 @@ on boot
 
 # BATTERY
 on property:sys.boot_completed=1
-    write /sys/class/power_supply/battery/boot_completed "1"
     copy /sys/class/power_supply/battery/battery_cycle /data/vendor/battery/battery_cycle
 
 on shutdown
