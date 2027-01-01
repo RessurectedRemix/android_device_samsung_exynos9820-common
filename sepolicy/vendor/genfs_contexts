@@ -43,6 +43,7 @@ genfscon sysfs /devices/platform/19050000.decon_t/vsync                         
 genfscon sysfs /devices/platform/battery/power_supply/battery/battery_cycle                                             u:object_r:sysfs_battery_writable:s0
 genfscon sysfs /devices/platform/battery/power_supply/battery/wc_tx_en                                                  u:object_r:sysfs_battery_writable:s0
 genfscon sysfs /devices/platform/bluetooth/rfkill/rfkill0/state                                                         u:object_r:sysfs_bt_writable:s0
+genfscon sysfs /devices/platform/dc_vibrator/leds/vibrator                                                              u:object_r:sysfs_vibrator:s0
 genfscon sysfs /devices/system/chip-id/revision                                                                         u:object_r:sysfs_chipid:s0
 genfscon sysfs /devices/virtual/sensors/hrm_sensor/led_current                                                          u:object_r:sysfs_sensors_writable:s0
 genfscon sysfs /devices/virtual/sensors/hrm_sensor/xtalk_code                                                           u:object_r:sysfs_sensors_writable:s0
